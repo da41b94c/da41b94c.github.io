@@ -1,0 +1,139 @@
+.callBtn {
+	--callBtnSize: 4rem;
+	--callBtnColor: #22c55e;
+	--callBtnColorHover: #16a34a;
+	--callBtnIconColor: #ffffff;
+	--callBtnPulseColor: rgb(34 197 94 / 35%);
+	--callBtnFocusColor: #111827;
+	--callBtnOffsetInline: max(1rem, env(safe-area-inset-right));
+	--callBtnOffsetBlock: max(1rem, env(safe-area-inset-bottom));
+	--callBtnZIndex: 1000;
+
+	position: fixed;
+	inset-inline-end: var(--callBtnOffsetInline);
+	inset-block-end: var(--callBtnOffsetBlock);
+	z-index: var(--callBtnZIndex);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: var(--callBtnSize);
+	height: var(--callBtnSize);
+	border: 0;
+	border-radius: 50%;
+	background-color: var(--callBtnColor);
+	box-shadow: 0 0.5rem 1.5rem rgb(15 23 42 / 24%);
+	color: var(--callBtnIconColor);
+	text-decoration: none;
+	isolation: isolate;
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+	transition:
+		background-color 160ms ease,
+		box-shadow 160ms ease,
+		transform 160ms ease;
+}
+
+.callBtn::before {
+	content: "";
+	position: absolute;
+	inset: -0.55rem;
+	z-index: -1;
+	border-radius: inherit;
+	background-color: var(--callBtnPulseColor);
+	pointer-events: none;
+	animation: callBtnPulse 3s ease-in-out infinite;
+}
+
+.callBtn::after {
+	content: "";
+	width: 46%;
+	height: 46%;
+	background-color: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z'/%3E%3C/svg%3E") center / contain no-repeat;
+	pointer-events: none;
+	transform-origin: center;
+	animation: callBtnRing 3s ease-in-out infinite;
+}
+
+.callBtn:hover {
+	background-color: var(--callBtnColorHover);
+	box-shadow: 0 0.65rem 1.75rem rgb(15 23 42 / 30%);
+	transform: translateY(-0.125rem) scale(1.03);
+}
+
+.callBtn:active {
+	box-shadow: 0 0.35rem 1rem rgb(15 23 42 / 22%);
+	transform: translateY(0) scale(0.97);
+}
+
+.callBtn:focus-visible {
+	outline: 0.2rem solid var(--callBtnFocusColor);
+	outline-offset: 0.25rem;
+}
+
+.callBtnLabel {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+.callBtn--static {
+	position: relative;
+	inset: auto;
+}
+
+@keyframes callBtnPulse {
+	0%,
+	100% {
+		opacity: 0.2;
+		transform: scale(0.82);
+	}
+
+	50% {
+		opacity: 0.9;
+		transform: scale(1);
+	}
+}
+
+@keyframes callBtnRing {
+	0%,
+	12%,
+	100% {
+		transform: rotate(0deg);
+	}
+
+	2%,
+	6%,
+	10% {
+		transform: rotate(12deg);
+	}
+
+	4%,
+	8% {
+		transform: rotate(-12deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.callBtn,
+	.callBtn::before,
+	.callBtn::after {
+		animation: none;
+		transition: none;
+	}
+}
+
+@media print {
+	.callBtn {
+		display: none;
+	}
+}

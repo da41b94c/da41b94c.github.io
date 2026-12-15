@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#04110b">
+	<meta name="referrer" content="no-referrer">
+	<meta name="description" content="Сравните два маршрута на одной схеме. Где меньше перегонов, а где быстрее?">
+	<title>Маршрут в метро — Полезный код</title>
+	<link rel="canonical" href="https://da41b94c.github.io/metro/">
+	<meta property="og:url" content="https://da41b94c.github.io/metro/">
+	<meta property="og:locale" content="ru_RU">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Полезный код">
+	<meta property="og:title" content="Маршрут в метро — Полезный код">
+	<meta property="og:description" content="Сравните два маршрута на одной схеме. Где меньше перегонов, а где быстрее?">
+	<meta property="og:image" content="https://da41b94c.github.io/inc/social/graph.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+	<link rel="stylesheet" href="../inc/css/core.css">
+
+	<script defer src="../inc/js/matrix.js"></script>
+	<script defer src="app.js"></script>
+</head>
+<body>
+	<a class="skip" href="#main">К содержанию</a>
+	<div class="matrix" aria-hidden="true"></div>
+	<header>
+		<a href="../" aria-label="Полезный код — главная"><img width="154" height="44" src="../inc/img/logo.svg" alt="Полезный код"></a>
+		<nav><a href="../#tools">Инструменты</a><a href="https://developer.donnoval.ru/">Статьи</a><a href="https://github.com/da41b94c">GitHub</a></nav>
+	</header>
+	<main id="main">
+		<div class="intro">
+			<a class="back" href="../#tools">← Все инструменты</a>
+			<h1>Маршрут в метро</h1>
+			<p>Сравните два маршрута на одной схеме. Где меньше перегонов, а где быстрее?</p>
+		</div>
+		<section class="panel stack">
+			<div class="pair">
+				<label>Откуда<select id="from"></select></label>
+				<label>Куда<select id="to"></select></label>
+			</div>
+			<div class="row"><button id="flip">Поменять местами</button><button id="example">Исходный маршрут</button></div>
+			<svg id="map" viewBox="0 0 640 276" xmlns="http://www.w3.org/2000/svg" aria-label="Учебная схема метро. Выберите две станции."></svg>
+			<div class="pair"><button class="primary" id="bfs" aria-pressed="true"></button><button id="fast" aria-pressed="false"></button></div>
+			<output id="path"></output>
+			<p class="note" id="caption"></p>
+			<p class="note">Учебная схема с вымышленными станциями. Цифры у линий показывают минуты между станциями. Время ожидания не учитывается.</p>
+		</section>
+		<div class="refs"><a href="https://github.com/da41b94c/dijkstras-algorithm-php">dijkstras-algorithm-php</a><a href="https://developer.donnoval.ru/dijkstras-algorithm-php/">Статья</a><a href="https://github.com/da41b94c/breadth-first-search-php">breadth-first-search-php</a><a href="https://developer.donnoval.ru/breadth-first-search-php/">Второй разбор</a></div>
+	</main>
+	<footer><a href="../">Полезный код</a><a href="https://t.me/helpfulcode">Telegram</a><a href="https://github.com/da41b94c/da41b94c.github.io">Исходный код</a></footer>
+</body>
+</html>

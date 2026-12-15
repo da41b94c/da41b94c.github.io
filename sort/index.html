@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#04110b">
+	<meta name="referrer" content="no-referrer">
+	<meta name="description" content="Запускайте быструю сортировку и сортировку выбором по шагам.">
+	<title>Сортировки — Полезный код</title>
+	<link rel="canonical" href="https://da41b94c.github.io/sort/">
+	<meta property="og:url" content="https://da41b94c.github.io/sort/">
+	<meta property="og:locale" content="ru_RU">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Полезный код">
+	<meta property="og:title" content="Сортировки — Полезный код">
+	<meta property="og:description" content="Запускайте быструю сортировку и сортировку выбором по шагам.">
+	<meta property="og:image" content="https://da41b94c.github.io/inc/social/bars.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+	<link rel="stylesheet" href="../inc/css/core.css">
+
+	<script defer src="../inc/js/matrix.js"></script>
+	<script defer src="app.js"></script>
+</head>
+<body>
+	<a class="skip" href="#main">К содержанию</a>
+	<div class="matrix" aria-hidden="true"></div>
+	<header>
+		<a href="../" aria-label="Полезный код — главная"><img width="154" height="44" src="../inc/img/logo.svg" alt="Полезный код"></a>
+		<nav><a href="../#tools">Инструменты</a><a href="https://developer.donnoval.ru/">Статьи</a><a href="https://github.com/da41b94c">GitHub</a></nav>
+	</header>
+	<main id="main">
+		<div class="intro">
+			<a class="back" href="../#tools">← Все инструменты</a>
+			<h1>Сортировки</h1>
+			<p>Запускайте быструю сортировку и сортировку выбором по шагам.</p>
+		</div>
+		<section class="panel stack">
+			<div class="pair">
+				<label>Алгоритм<select id="algo"><option value="quick">Быстрая сортировка</option><option value="select">Сортировка выбором</option></select></label>
+				<label>Числа от 1 до 99, до 16 значений<input id="nums" value="65 18 42 87 36 52 24 79 30 55" maxlength="80" autocomplete="off"></label>
+			</div>
+			<div class="row"><button id="run" class="primary">Пуск</button><button id="step">Шаг</button><button id="back">Назад</button><button id="reset">Сначала</button><button id="mix">Перемешать</button></div>
+			<div id="chart" aria-label="Значения массива"></div>
+			<output id="stats"></output>
+			<p id="info" class="note"></p>
+		</section>
+		<div class="refs"><a href="https://github.com/da41b94c/qsort-php">qsort-php</a><a href="https://developer.donnoval.ru/qsort-php/">Статья</a><a href="https://github.com/da41b94c/selection-sort-php">selection-sort-php</a><a href="https://developer.donnoval.ru/selection-sort/">Второй разбор</a></div>
+	</main>
+	<footer><a href="../">Полезный код</a><a href="https://t.me/helpfulcode">Telegram</a><a href="https://github.com/da41b94c/da41b94c.github.io">Исходный код</a></footer>
+</body>
+</html>

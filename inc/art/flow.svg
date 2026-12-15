@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190" fill="none" stroke="#78ffb4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="glass" x2="0.35" y2="1"><stop stop-color="#0d3126"/><stop offset="1" stop-color="#198954"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="0"><stop stop-color="#1b955c"/><stop offset=".52" stop-color="#b3ffcb"/><stop offset="1" stop-color="#38bf97"/></linearGradient>
+<pattern id="grid" width="22" height="12" patternUnits="userSpaceOnUse"><path d="M0 6L11 0L22 6L11 12Z" stroke="#70ffab" stroke-opacity=".22" stroke-width=".8"/></pattern>
+</defs>
+<path d="M20 29C102 29 63 95 141 95M20 95H188M20 161C102 161 63 95 141 95" stroke="url(#edge)" stroke-width="5"/><g fill="#0b3322" stroke-width="3"><circle cx="20" cy="29" r="11"/><circle cx="20" cy="95" r="11"/><circle cx="20" cy="161" r="11"/></g><circle cx="176" cy="95" r="33" fill="url(#glass)" stroke="#dcff7d"/><path d="M162 95h28m-11-11 11 11-11 11" stroke="#dcff7d" stroke-width="4"/>
+</svg>

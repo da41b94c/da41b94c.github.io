@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#04110b">
+	<meta name="referrer" content="no-referrer">
+	<meta name="description" content="Настройте цвет, размер и положение кнопки. Скопируйте готовый код.">
+	<title>Кнопка звонка — Полезный код</title>
+	<link rel="canonical" href="https://da41b94c.github.io/callbtn/">
+	<meta property="og:url" content="https://da41b94c.github.io/callbtn/">
+	<meta property="og:locale" content="ru_RU">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Полезный код">
+	<meta property="og:title" content="Кнопка звонка — Полезный код">
+	<meta property="og:description" content="Настройте цвет, размер и положение кнопки. Скопируйте готовый код.">
+	<meta property="og:image" content="https://da41b94c.github.io/inc/social/phone.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+	<link rel="stylesheet" href="../inc/css/core.css">
+	<link rel="stylesheet" href="button.css">
+	<script defer src="../inc/js/matrix.js"></script>
+	<script defer src="app.js"></script>
+</head>
+<body>
+	<a class="skip" href="#main">К содержанию</a>
+	<div class="matrix" aria-hidden="true"></div>
+	<header>
+		<a href="../" aria-label="Полезный код — главная"><img width="154" height="44" src="../inc/img/logo.svg" alt="Полезный код"></a>
+		<nav><a href="../#tools">Инструменты</a><a href="https://developer.donnoval.ru/">Статьи</a><a href="https://github.com/da41b94c">GitHub</a></nav>
+	</header>
+	<main id="main">
+		<div class="intro">
+			<a class="back" href="../#tools">← Все инструменты</a>
+			<h1>Кнопка звонка</h1>
+			<p>Настройте цвет, размер и положение кнопки. Скопируйте готовый код.</p>
+		</div>
+		<div class="split">
+			<section class="panel stack">
+				<label>Телефон в международном формате<input id="phone" type="tel" autocomplete="off" maxlength="32" value="+7 000 000-00-00"></label>
+				<div class="pair"><label>Цвет кнопки<input type="color" id="color" value="#008451"></label><label>При наведении<input type="color" id="hover" value="#075e44"></label></div>
+				<label>Размер <output id="sizeValue"></output><input type="range" id="size" min="44" max="96" step="2" value="64"></label>
+				<label>Положение<select id="pos"><option value="right">Внизу справа</option><option value="left">Внизу слева</option><option value="inline">В тексте</option></select></label>
+				<label>Анимация<select id="motion"><option value="yes">Пульсация и звонок</option><option value="no">Без анимации</option></select></label>
+			</section>
+			<section class="panel stack">
+				<h2>Пример на странице</h2>
+				<div id="preview"><span class="callBtn callBtn--static" tabindex="0" role="img" aria-label="Макет кнопки звонка"></span></div>
+				<p class="note">Пример не совершает звонков. Перед публикацией замените тестовый номер своим.</p>
+			</section>
+		</div>
+		<section class="panel stack" style="margin-top:18px">
+			<h2>Готовый HTML и CSS</h2>
+			<p class="note">Скачайте button.css, положите рядом с HTML-страницей и вставьте код в нужное место. Если стили уже подключены, пропустите первую строку.</p>
+			<div class="row"><a class="action primary" href="button.css" download>Скачать button.css</a><button id="copy">Скопировать код</button><a href="LICENSE.txt">MIT</a></div>
+			<pre id="code" tabindex="0"></pre>
+			<output id="feedback"></output>
+		</section>
+		<div class="refs"><a href="https://github.com/da41b94c/callbtn">callbtn</a><a href="https://developer.donnoval.ru/callbtn/">Статья</a></div>
+	</main>
+	<footer><a href="../">Полезный код</a><a href="https://t.me/helpfulcode">Telegram</a><a href="https://github.com/da41b94c/da41b94c.github.io">Исходный код</a></footer>
+</body>
+</html>
